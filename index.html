@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MW History</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #1a1a2e;
+            color: #e0e0e0;
+        }
+        .study-section {
+            transition: background-color 0.5s ease-in-out;
+            border-radius: 12px;
+            padding: 1rem;
+            margin-bottom: 1.5rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .underlined {
+            text-decoration: underline;
+            text-decoration-color: #fca5a5;
+            text-decoration-thickness: 3px;
+            text-underline-offset: 4px;
+            transition: text-decoration 0.2s ease-in-out;
+        }
+        .controls-container {
+            position: sticky;
+            top: 0;
+            background-color: #1a1a2e;
+            padding: 1rem;
+            z-index: 10;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .highlighted-text {
+            color: #d8b4fe;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body class="p-6 md:p-12">
+    
+    <header class="text-center mb-8">
+        <h1 class="text-3xl md:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r" style="color:#fca5a5">
+            MW History | Study Guide
+        </h1>
+        <p class="mt-2 text-md md:text-lg text-gray-400">Scientific Revolution / Enlightenment</p>
+    </header>
+
+    <div class="controls-container flex flex-col md:flex-row items-center justify-center space-y-4 md:space-y-0 md:space-x-4 rounded-xl shadow-lg mb-8">
+        <button id="playBtn" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded-lg transition duration-300 transform hover:scale-105 shadow-xl">
+            Play
+        </button>
+        <button id="stopBtn" class="bg-red-600 hover:bg-red-700 text-white font-bold py-2 px-6 rounded-lg transition duration-300 transform hover:scale-105 shadow-xl">
+            Stop
+        </button>
+        <div id="status" class="text-white font-bold p-2 text-center">Ready to play</div>
+    </div>
+
+    <main class="max-w-4xl mx-auto">
+        
+        <div class="study-section" data-section="1">
+            <h2 class="text-lg font-bold mb-2">1. Who believed that people were born with natural rights?</h2>
+            <div class="section-content">
+                <p><strong>Answer: </strong>John Locke</p>
+                <p class="mt-2 text-sm text-gray-300"><strong>Brief Overview:</strong> Locke believed people have <span class="highlighted-text">natural rights</span> to <span class="highlighted-text">life, liberty, and property</span>, and that governments exist to protect these rights.</p>
+            </div>
+        </div>
+
+        <div class="study-section" data-section="2">
+            <h2 class="text-lg font-bold mb-2">2. Which Enlightenment thinker believed that governments should have a separation of powers?</h2>
+            <div class="section-content">
+                <p><strong>Answer: </strong>Montesquieu</p>
+                <p class="mt-2 text-sm text-gray-300"><strong>Brief Overview:</strong> Montesquieu argued that <span class="highlighted-text">power should be divided</span> into three branches (legislative, executive, judicial) to <span class="highlighted-text">prevent any single branch from becoming too powerful</span>.</p>
+            </div>
+        </div>
+
+        <div class="study-section" data-section="3">
+            <h2 class="text-lg font-bold mb-2">3. What was the Heliocentric theory? Who came up with it?</h2>
+            <div class="section-content">
+                <p><strong>Answer: </strong>Sun-centered universe - Copernicus</p>
+                <p class="mt-2 text-sm text-gray-300"><strong>Brief Overview:</strong> Copernicus proposed that the <span class="highlighted-text">Earth and planets revolve around the Sun</span>, challenging the <span class="highlighted-text">Earth-centered view</span>.</p>
+            </div>
+        </div>
+        
+        <div class="study-section" data-section="4">
+            <h2 class="text-lg font-bold mb-2">4. What was the Geocentric Theory? Who came up with it?</h2>
+            <div class="section-content">
+                <p><strong>Answer: </strong>Earth-centered universe - Ptolemy</p>
+                <p class="mt-2 text-sm text-gray-300"><strong>Brief Overview:</strong> Ptolemy’s model placed <span class="highlighted-text">Earth at the center of the universe</span>, a view held for <span class="highlighted-text">centuries</span>.</p>
+            </div>
+        </div>
+        
+        <div class="study-section" data-section="5">
+            <h2 class="text-lg font-bold mb-2">5. Who discovered the circulation of blood through the body and is known as the father of modern medicine?</h2>
+            <div class="section-content">
+                <p><strong>Answer: </strong>William Harvey</p>
+                <p class="mt-2 text-sm text-gray-300"><strong>Brief Overview:</strong> Harvey demonstrated that the <span class="highlighted-text">heart pumps blood</span> through a <span class="highlighted-text">closed circulatory system</span>, revolutionizing <span class="highlighted-text">medical science</span>.</p>
+            </div>
+        </div>
+        
+        <div class="study-section" data-section="6">
+            <h2 class="text-lg font-bold mb-2">6. Who theorized that the state of nature was a cruel, harsh place and that absolute monarchy was the best form of government?</h2>
+            <div class="section-content">
+                <p><strong>Answer: </strong>Thomas Hobbes</p>
+                <p class="mt-2 text-sm text-gray-300"><strong>Brief Overview:</strong> Hobbes believed people needed a <span class="highlighted-text">strong, absolute ruler</span> to avoid chaos, as life without one would be <span class="highlighted-text">brutal</span>.</p>
+            </div>
+        </div>
+        
+        <div class="study-section" data-section="7">
+            <h2 class="text-lg font-bold mb-2">7. Who invented the first telescope?</h2>
+            <div class="section-content">
+                <p><strong>Answer: </strong>Galileo Galilei</p>
+                <p class="mt-2 text-sm text-gray-300"><strong>Brief Overview:</strong> Galileo improved the telescope and used it to confirm the <span class="highlighted-text">heliocentric model</span> with his <span class="highlighted-text">astronomical observations</span>.</p>
+            </div>
+        </div>
+        
+        <div class="study-section" data-section="8">
+            <h2 class="text-lg font-bold mb-2">8. Who believed that there should be a separation between Church and State?</h2>
+            <div class="section-content">
+                <p><strong>Answer: </strong>Voltaire</p>
+                <p class="mt-2 text-sm text-gray-300"><strong>Brief Overview:</strong> Voltaire advocated for <span class="highlighted-text">religious freedom</span> and a <span class="highlighted-text">clear separation</span> of church and government.</p>
+            </div>
+        </div>
+        
+        <div class="study-section" data-section="9">
+            <h2 class="text-lg font-bold mb-2">9. Who wrote the Social Contract?</h2>
+            <div class="section-content">
+                <p><strong>Answer: </strong>Jean-Jacques Rousseau</p>
+                <p class="mt-2 text-sm text-gray-300"><strong>Brief Overview:</strong> Rousseau argued that governments should be based on a <span class="highlighted-text">social contract</span>, where people agree to form a society for <span class="highlighted-text">mutual benefit</span>.</p>
+            </div>
+        </div>
+        
+        <div class="study-section" data-section="10">
+            <h2 class="text-lg font-bold mb-2">10. What is Tabula Rasa and who came up with it?</h2>
+            <div class="section-content">
+                <p><strong>Answer: </strong>Clean slate - John Locke</p>
+                <p class="mt-2 text-sm text-gray-300"><strong>Brief Overview:</strong> Locke believed people are born with a <span class="highlighted-text">"blank slate" mind</span>, and all knowledge comes from <span class="highlighted-text">experience</span>.</p>
+            </div>
+        </div>
+        
+        <div class="study-section" data-section="11">
+            <h2 class="text-lg font-bold mb-2">11. Who wrote Candide?</h2>
+            <div class="section-content">
+                <p><strong>Answer: </strong>Voltaire</p>
+                <p class="mt-2 text-sm text-gray-300"><strong>Brief Overview:</strong> <em>Candide</em> is a <span class="highlighted-text">satirical work</span> critiquing <span class="highlighted-text">optimism, religion, and social systems</span> of the time.</p>
+            </div>
+        </div>
+        
+        <div class="study-section" data-section="12">
+            <h2 class="text-lg font-bold mb-2">12. Which Enlightenment thinker argued for religious toleration?</h2>
+            <div class="section-content">
+                <p><strong>Answer: </strong>John Locke</p>
+                <p class="mt-2 text-sm text-gray-300"><strong>Brief Overview:</strong> Locke argued for <span class="highlighted-text">religious freedom</span> and that the government should <span class="highlighted-text">not interfere</span> in people’s religious practices.</p>
+            </div>
+        </div>
+        
+        <div class="study-section" data-section="13">
+            <h2 class="text-lg font-bold mb-2">13. Who wrote the Two Treatises on Government?</h2>
+            <div class="section-content">
+                <p><strong>Answer: </strong>John Locke</p>
+                <p class="mt-2 text-sm text-gray-300"><strong>Brief Overview:</strong> Locke argued for <span class="highlighted-text">natural rights</span> and that government power comes from the <span class="highlighted-text">consent of the governed</span>.</p>
+            </div>
+        </div>
+        
+        <div class="study-section" data-section="14">
+            <h2 class="text-lg font-bold mb-2">14. Who is quoted as “I think, therefore I am?”</h2>
+            <div class="section-content">
+                <p><strong>Answer: </strong>René Descartes</p>
+                <p class="mt-2 text-sm text-gray-300"><strong>Brief Overview:</strong> Descartes used this phrase to express that <span class="highlighted-text">thinking proves existence</span> and is the foundation of <span class="highlighted-text">knowledge</span>.</p>
+            </div>
+        </div>
+        
+        <div class="study-section" data-section="15">
+            <h2 class="text-lg font-bold mb-2">15. Who discovered that planets move in ellipses?</h2>
+            <div class="section-content">
+                <p><strong>Answer: </strong>Johannes Kepler</p>
+                <p class="mt-2 text-sm text-gray-300"><strong>Brief Overview:</strong> Kepler showed that planets orbit the Sun in <span class="highlighted-text">elliptical paths</span>, not <span class="highlighted-text">perfect circles</span>.</p>
+            </div>
+        </div>
+        
+        <div class="study-section" data-section="16">
+            <h2 class="text-lg font-bold mb-2">16. Which student of Copernicus would eventually prove him correct?</h2>
+            <div class="section-content">
+                <p><strong>Answer: </strong>Johannes Kepler</p>
+                <p class="mt-2 text-sm text-gray-300"><strong>Brief Overview:</strong> Kepler's <span class="highlighted-text">laws of planetary motion</span> confirmed Copernicus’s <span class="highlighted-text">heliocentric theory</span>.</p>
+            </div>
+        </div>
+        
+        <div class="study-section" data-section="17">
+            <h2 class="text-lg font-bold mb-2">17. Who was the first person to propose gravity?</h2>
+            <div class="section-content">
+                <p><strong>Answer: </strong>Isaac Newton</p>
+                <p class="mt-2 text-sm text-gray-300"><strong>Brief Overview:</strong> Newton formulated the <span class="highlighted-text">law of gravity</span>, showing that all objects are <span class="highlighted-text">attracted to each other</span>.</p>
+            </div>
+        </div>
+        
+        <div class="study-section" data-section="18">
+            <h2 class="text-lg font-bold mb-2">18. Who used math to apply it to the human world?</h2>
+            <div class="section-content">
+                <p><strong>Answer: </strong>Isaac Newton</p>
+                <p class="mt-2 text-sm text-gray-300"><strong>Brief Overview:</strong> Newton applied <span class="highlighted-text">mathematical principles</span> to explain <span class="highlighted-text">motion and forces</span> in the natural world.</p>
+            </div>
+        </div>
+        
+        <div class="study-section" data-section="19">
+            <h2 class="text-lg font-bold mb-2">19. Who is credited with proposing the Scientific Method?</h2>
+            <div class="section-content">
+                <p><strong>Answer: </strong>Roger Bacon</p>
+                <p class="mt-2 text-sm text-gray-300"><strong>Brief Overview:</strong> Bacon emphasized <span class="highlighted-text">observation, experimentation</span>, and <span class="highlighted-text">logical reasoning</span> in scientific inquiry.</p>
+            </div>
+        </div>
+        
+        <div class="study-section" data-section="20">
+            <h2 class="text-lg font-bold mb-2">20. What are Salons?</h2>
+            <div class="section-content">
+                <p><strong>Answer: </strong>Philosophical gatherings in France</p>
+                <p class="mt-2 text-sm text-gray-300"><strong>Brief Overview:</strong> Salons were social gatherings where intellectuals discussed <span class="highlighted-text">philosophy, science, and politics</span>.</p>
+            </div>
+        </div>
+        
+        <div class="study-section" data-section="21">
+            <h2 class="text-lg font-bold mb-2">21. Who wrote The Spirit of Laws?</h2>
+            <div class="section-content">
+                <p><strong>Answer: </strong>Montesquieu</p>
+                <p class="mt-2 text-sm text-gray-300"><strong>Brief Overview:</strong> Montesquieu’s book discussed the <span class="highlighted-text">separation of powers</span> and its importance in <span class="highlighted-text">preventing tyranny</span>.</p>
+            </div>
+        </div>
+        
+        <div class="study-section" data-section="22">
+            <h2 class="text-lg font-bold mb-2">22. Who argued that government is a contract between the people and government, and that if the contract is broken, the government should be replaced?</h2>
+            <div class="section-content">
+                <p><strong>Answer: </strong>John Locke</p>
+                <p class="mt-2 text-sm text-gray-300"><strong>Brief Overview:</strong> Locke believed people had the <span class="highlighted-text">right to overthrow</span> a government that fails to protect their <span class="highlighted-text">natural rights</span>.</p>
+            </div>
+        </div>
+        
+        <div class="study-section" data-section="23">
+            <h2 class="text-lg font-bold mb-2">23. What are some U.S. documents that have Enlightenment ideas?</h2>
+            <div class="section-content">
+                <p><strong>Answer: </strong>Declaration of Independence, U.S. Constitution, Bill of Rights</p>
+                <p class="mt-2 text-sm text-gray-300"><strong>Brief Overview:</strong> These documents reflect <span class="highlighted-text">Enlightenment principles</span> like <span class="highlighted-text">natural rights</span>, <span class="highlighted-text">liberty</span>, and <span class="highlighted-text">separation of powers</span>.</p>
+            </div>
+        </div>
+        
+        <div class="study-section" data-section="24">
+            <h2 class="text-lg font-bold mb-2">24. What were the important outcomes of the Scientific Revolution and Enlightenment? How did these things change the world?</h2>
+            <div class="section-content">
+                <p><strong>Answer: </strong>Scientific Method, Rational Thinking, Secularism, Government Reform</p>
+                <p class="mt-2 text-sm text-gray-300"><strong>Brief Overview:</strong> These movements promoted <span class="highlighted-text">reason, scientific inquiry</span>, <span class="highlighted-text">secularism</span>, and reforms in government, laying the foundation for <span class="highlighted-text">modern science</span> and <span class="highlighted-text">democracy</span>.</p>
+            </div>
+        </div>
+        
+    </main>
+    
+    <script>
+        const studySections = document.querySelectorAll('.study-section');
+        const playBtn = document.getElementById('playBtn');
+        const stopBtn = document.getElementById('stopBtn');
+        const statusEl = document.getElementById('status');
+        let currentSectionIndex = 0;
+        let isPlaying = false;
+        
+        const speechSynthesis = window.speechSynthesis;
+        let voices = [];
+        
+        function getVoices() {
+            voices = speechSynthesis.getVoices();
+        }
+        
+        if (speechSynthesis.onvoiceschanged !== undefined) {
+            speechSynthesis.onvoiceschanged = getVoices;
+        }
+
+        // A helper function to restore the section's HTML
+        function restoreOriginalHtml(section) {
+            if (section.originalHtml) {
+                section.innerHTML = section.originalHtml;
+            }
+            section.style.backgroundColor = 'transparent';
+        }
+
+        // This function prepares the section's content for highlighting without losing formatting
+        function prepareSectionForHighlighting(section) {
+            const allSpans = [];
+
+            // This recursive function traverses the DOM tree and wraps words in spans
+            function wrapWords(node) {
+                if (node.nodeType === Node.TEXT_NODE) {
+                    const text = node.nodeValue;
+                    if (text.trim() === '') {
+                        return; // Skip empty text nodes
+                    }
+                    // This regex now splits the text into words and non-words
+                    const parts = text.split(/(\b\w+\b|\s+)/);
+                    const fragment = document.createDocumentFragment();
+                    parts.forEach(part => {
+                        if (part.length === 0) return;
+                        if (/\b\w+\b/.test(part)) { // Check if the part is a word
+                            const span = document.createElement('span');
+                            span.textContent = part;
+                            fragment.appendChild(span);
+                            allSpans.push(span);
+                        } else {
+                            // Append non-word parts as plain text nodes
+                            fragment.appendChild(document.createTextNode(part));
+                        }
+                    });
+                    // Replace the original text node with the fragment
+                    node.parentNode.replaceChild(fragment, node);
+                } else if (node.nodeType === Node.ELEMENT_NODE) {
+                    // Recursively process child nodes of an element
+                    Array.from(node.childNodes).forEach(child => wrapWords(child));
+                }
+            }
+
+            // Start wrapping words from the main content elements
+            const h2 = section.querySelector('h2');
+            const content = section.querySelector('.section-content');
+            wrapWords(h2);
+            wrapWords(content);
+            
+            return allSpans; // Return the flat array of all word spans
+        }
+
+        function playSection(section) {
+            if (!isPlaying) return;
+
+            // Highlight the current section with a readable color
+            section.style.backgroundColor = 'rgba(96, 165, 250, 0.2)';
+            section.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            
+            // Get the full text for the utterance BEFORE modifying the DOM
+            const fullText = section.textContent;
+
+            // Prepare the section by wrapping all words in spans for visual highlighting
+            const allSpans = prepareSectionForHighlighting(section);
+
+            const utterance = new SpeechSynthesisUtterance(fullText);
+            
+            // Find a suitable voice, prioritizing an American English accent
+            if (voices.length > 0) {
+                const usVoice = voices.find(voice => voice.lang.startsWith('en-US'));
+                utterance.voice = usVoice || voices[0];
+            }
+            
+            let currentWordIndex = 0;
+            
+            utterance.onboundary = (event) => {
+                if (event.name === 'word') {
+                    // Remove underline from the previous word
+                    const prevUnderlined = section.querySelector('.underlined');
+                    if (prevUnderlined) {
+                        prevUnderlined.classList.remove('underlined');
+                    }
+                    
+                    // Apply underline to the current word
+                    if (currentWordIndex < allSpans.length) {
+                        allSpans[currentWordIndex].classList.add('underlined');
+                        currentWordIndex++;
+                    }
+                }
+            };
+            
+            utterance.onend = () => {
+                restoreOriginalHtml(section);
+                
+                currentSectionIndex++;
+                if (currentSectionIndex < studySections.length) {
+                    playSection(studySections[currentSectionIndex]);
+                } else {
+                    stopPlayback();
+                }
+            };
+
+            utterance.onerror = (event) => {
+                console.error('SpeechSynthesisUtterance.onerror', event);
+                statusEl.textContent = 'Error: could not play audio.';
+                stopPlayback();
+            };
+            
+            speechSynthesis.speak(utterance);
+        }
+
+        function stopPlayback() {
+            isPlaying = false;
+            speechSynthesis.cancel();
+            statusEl.textContent = 'Playback stopped.';
+            
+            studySections.forEach(section => {
+                restoreOriginalHtml(section);
+            });
+        }
+        
+        playBtn.addEventListener('click', () => {
+            if (speechSynthesis.speaking) {
+                stopPlayback();
+            }
+            
+            isPlaying = true;
+            currentSectionIndex = 0;
+            statusEl.textContent = 'Playing...';
+            
+            // Store original HTML for all sections before starting playback
+            studySections.forEach(section => {
+                section.originalHtml = section.innerHTML;
+            });
+            
+            playSection(studySections[currentSectionIndex]);
+        });
+        
+        stopBtn.addEventListener('click', () => {
+            stopPlayback();
+        });
+
+        // Initial setup on page load
+        window.onload = function() {
+            getVoices();
+        };
+    </script>
+</body>
+</html>
